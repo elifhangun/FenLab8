@@ -76,6 +76,12 @@ This sketch helps students:
 
 ---
 
+## Usage Video
+
+https://github.com/user-attachments/assets/c0c5a6d8-f52a-4bb2-b199-2361637b6916
+
+---
+
 ## License
 
 This project is created for educational purposes. You are free to use, modify, and distribute it with attribution.
